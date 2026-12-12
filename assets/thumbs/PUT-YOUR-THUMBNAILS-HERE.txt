@@ -1,0 +1,5 @@
+PUT YOUR THUMBNAILS HERE
+========================
+One image per video (JPG or PNG, 16:9, for example 1280x720).
+Then write its path in js/config.js, for example:  thumb:'assets/thumbs/my-youtube-edit.jpg'
+For graphic designs put the design image here too and use:  img:'assets/thumbs/my-logo.png'

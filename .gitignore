@@ -1,0 +1,8 @@
+# big original videos stay on your computer, only the web versions in assets/videos go to GitHub
+originals/
+web-videos/
+*.mov
+*.mkv
+*.avi
+.DS_Store
+Thumbs.db

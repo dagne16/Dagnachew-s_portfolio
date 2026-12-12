@@ -1,0 +1,39 @@
+WHERE ARE THE PLACEHOLDERS?  (everything you can replace with your own work)
+============================================================================
+Every video and design already has a labeled PLACEHOLDER file. To use your own work,
+REPLACE the file with yours and keep the SAME FILE NAME - nothing else to edit.
+(Or use other file names and change the paths in js/config.js, in the list called WORKS.)
+
+VIDEOS  -> folder  assets/videos/
+  video-1.mp4   "YouTube Edit"      thumbnail: assets/thumbs/video-1.jpg
+  video-2.mp4   "Agency Ad"         thumbnail: assets/thumbs/video-2.jpg
+  video-3.mp4   "Motion Titles"     thumbnail: assets/thumbs/video-3.jpg
+  video-4.mp4   "Reels & Shorts"    thumbnail: assets/thumbs/video-4.jpg
+  video-5.mp4   "Brand Promo"       thumbnail: assets/thumbs/video-5.jpg
+  video-6.mp4   "Cinematic Cut"     thumbnail: assets/thumbs/video-6.jpg
+
+GRAPHIC DESIGNS  -> folder  assets/thumbs/
+  design-1.png  "Logo & Branding"
+  design-2.png  "Social Media Posts"
+  design-3.png  "Posters & Flyers"
+  design-4.png  "Thumbnails"
+
+WHERE THEY SHOW UP ON THE SITE
+  - Work page: every video and design is a card (video card = thumbnail + play button;
+    hover = silent preview; click = plays in the pop-up player).
+  - Home page TOP: the framed picture on the left slides through the same 6 videos in a loop.
+    (swipe or click it: click opens the pop-up player)
+  - Home page: "Featured work" (SHOWREEL) wall uses the same 6 videos and thumbnails.
+
+OTHER FILES YOU MAY WANT TO REPLACE  -> folder  assets/media/
+  intro.mp4      the opening video (guy on the couch pressing the remote)
+  still.jpg      the TV picture the intro zooms into
+  avatar.jpg     your round face picture (header and mobile menu)
+  preview.mp4    sample clip, only used if a work has no video
+
+OPTIONAL per video (js/config.js):  preview:'assets/videos/my-preview.mp4'
+  = a very short silent clip that plays inside the card (if empty, the main video is used).
+
+TIPS: MP4 (H.264), WIDE 16:9 (1920x1080 best), short clips, as small as possible.
+      Thumbnails 16:9 too (1920x1080 or 1280x720). The Home picture is a wide 16:9 frame, so 16:9
+      videos fill it fully without cropping. The placeholders are already 1920x1080 as a guide.
