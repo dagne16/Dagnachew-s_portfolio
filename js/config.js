@@ -90,8 +90,8 @@ var ABOUT={
   title:'Who\'s Dagnachew Tilahun?',
   intro:'',
   notes:[
-    {t:'Background', p:'Hey, I’m Dagnachew Tilahun , a Senior Video Editor calling Addis Ababa, Ethiopia . I sharpened my skills at Addis Ababa University, and over the last 4 years, I’ve been in the trenches cutting everything from scroll-stopping social campaigns to cinematic commercial ads.'},
-    {t:'How I work', p:'My process is built for speed and quality. I organize your footage, lock in the narrative flow, and deliver a first cut for review. We refine the pacing, sound, and graphics together, then I handle the final polish—color, audio mix, and delivery. As a senior editor, you get a smooth, professional workflow from start to finish.'},
+    {t:'Background', p:'Hey, I\'m Dagnachew Tilahun  a Senior Video Editor based in Addis Ababa, Ethiopia. I honed my skills at Addis Ababa University, and over the past 4 years I\'ve cut everything from scroll-stopping social campaigns to cinematic commercial ads.'},
+    {t:'How I work', p:'My process is built for speed and quality. I organize your footage, lock in the arrative flow, and deliver a first cut for review. We refine the pacing, sound, and graphics together, then I handle the final polish—color, audio mix, and delivery. As a senior editor, you get a smooth, professional workflow from start to finish.'},
     
     {t:'Languages & availability', p:'I speak three languages fluently: Amharic, English, and Spanish. I’m available for remote projects worldwide, and I can travel for on-site shoots if needed. My schedule is flexible, and I can accommodate tight deadlines when necessary.'}
   ]
